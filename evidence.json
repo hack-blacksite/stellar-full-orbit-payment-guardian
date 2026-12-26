@@ -1,0 +1,20 @@
+{
+  "network": "stellar-testnet",
+  "sender_public": "GBLGKMLJ6F42KAKLUVCNNCD7UKUTY6BNWJMJTNKNT5NZ7FJ5PSCGLGKZ",
+  "receiver_public": "GCU5RHL6JQSYBKEPEK2FYGMZ7VFLP5IRIEBBDGJEB3HVJSWUKBOXSDZQ",
+  "guardian_verdict": {
+    "verdict": "ALLOW",
+    "reasons": [],
+    "destination": "GCU5RHL6JQSYBKEPEK2FYGMZ7VFLP5IRIEBBDGJEB3HVJSWUKBOXSDZQ",
+    "amount": 1,
+    "asset": "XLM",
+    "memo": "full-orbit-guardian",
+    "mode": "paper",
+    "signed": false
+  },
+  "tx_hash": "414b9887184bd506c2e8551a8c2d65a243cb5032f8966da797225da83982b5f0",
+  "ledger": 6443925,
+  "successful": true,
+  "horizon_url": "https://horizon-testnet.stellar.org/transactions/414b9887184bd506c2e8551a8c2d65a243cb5032f8966da797225da83982b5f0",
+  "explorer_url": "https://stellar.expert/explorer/testnet/tx/414b9887184bd506c2e8551a8c2d65a243cb5032f8966da797225da83982b5f0"
+}
